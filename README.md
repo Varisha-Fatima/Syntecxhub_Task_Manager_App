@@ -63,7 +63,7 @@ Task-Manager-App/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Varisha-Fatima/Syntecxhub_Task_Manager_App
 cd Task-Manager-App
 ```
 
